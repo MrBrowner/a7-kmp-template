@@ -1,15 +1,3 @@
-# 🍉 KMP Wizard Template — AGP 9.0.0 with Build-Logic Convention Plugins Ready
-
-A clean **Kotlin Multiplatform (KMP)** starter generated with the **Kotlin Multiplatform Wizard** and then updated to work smoothly with **Android Gradle Plugin (AGP) 9.0.0** and adding **Build-Logic Module**.
-
-Here is [a Medium article](https://blog.watermelonkode.com/build-logic-module-in-kotlin-multiplatform-with-android-gradle-plugin-9-8378978b54ef) to explain all changes. Moreover, this repository is published as a **GitHub Template** — click **“Use this template”** to create your own project in seconds.
-
-<img width="600" alt="new-medium-article" src="https://github.com/user-attachments/assets/ae6f1f7a-bc93-47fb-a5bc-b1e084bc55f3" />
-
-<img width="600" alt="Screenshot 2026-02-15 at 16 17 22" src="https://github.com/user-attachments/assets/f720eb84-d57b-4e92-be8d-f779f2394c38" />
-
----
-
 ## Why this template?
 
 If you’ve ever generated a project from the KMP Wizard and then hit friction upgrading to **AGP 9**, this template is meant to be the “already-migrated” starting point.
@@ -100,13 +88,6 @@ AGP 9 introduces / solidifies changes that matter for KMP projects, including:
 This template is structured with those realities in mind.
 
 ---
-
-## watermelonKode🍉 on social media
-
-We are new but try to help Kotlin Multiplatform community. Feel free to follow us on socail media for more KMP + CMP contents, apps, GitHub repositories, Medium articles, news and more: https://linktr.ee/watermelonKode
-
----
-
 ## License
 
 Apache-2.0 (see `LICENSE`).
